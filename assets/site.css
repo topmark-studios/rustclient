@@ -30,6 +30,9 @@ section{padding:110px 0 0}
 details{border-top:1px solid #343b45;padding:16px 0}details:last-child{border-bottom:1px solid #343b45}summary{font-weight:700;cursor:pointer}details p{margin-top:8px}
 .next{display:grid;grid-template-columns:1.25fr 1fr;gap:6px;margin-top:110px}.next .pl{padding:44px;text-decoration:none;min-height:290px;display:flex;flex-direction:column;justify-content:flex-end}.next h2{font-size:44px}.next p{margin-top:10px}.next .on p{color:#fff}
 footer{margin-top:100px;padding:34px 0 44px;background:var(--card);color:var(--muted);font-size:13px}footer p{max-width:none;color:inherit}
+.law{display:flex;flex-wrap:wrap;gap:4px 26px;margin-bottom:14px}.law a{font-size:15px;font-weight:700;color:var(--text);padding:6px 0;text-underline-offset:4px}
+/* privacy, cookies, terms */
+.doc{padding-top:150px}.doc>*{max-width:68ch}.doc h1{max-width:none}.doc .when{margin-top:14px;color:var(--muted);font-size:14px}.doc .lead{margin-top:34px;font-size:20px;color:var(--text)}.doc h2{font-size:26px;letter-spacing:-.02em;line-height:1.2;margin-top:48px}.doc h2+*{margin-top:12px}.doc p+p,.doc p+ul,.doc ul+p{margin-top:14px}.doc ul{padding-left:22px;color:var(--soft)}.doc li+li{margin-top:8px}.doc li::marker{color:var(--hot)}.doc b{color:var(--text)}.doc a{color:var(--text);text-underline-offset:4px}
 /* cosmetics */
 .shop{padding-top:120px;padding-bottom:40px;background:linear-gradient(0deg,var(--bg),transparent 30%),linear-gradient(90deg,#14171cf5 30%,#14171c90),url(noon.jpg) 60% 40%/cover}
 .shop .w{display:grid;grid-template-columns:1fr 520px;gap:40px}.shop h1{font-size:clamp(44px,6.4vw,92px)}.shop p{margin-top:20px;font-size:18px}
