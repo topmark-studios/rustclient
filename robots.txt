@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rustclient.topmark-studios.workers.dev/sitemap.xml
