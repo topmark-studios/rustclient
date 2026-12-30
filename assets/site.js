@@ -3,5 +3,5 @@ function rust(el,depth=.86,seed=3,n=4){const r=el.getBoundingClientRect(),w=Math
 const all=()=>document.querySelectorAll('.pl').forEach((e,i)=>{const h=e.offsetHeight/4;rust(e,h<30?1-1/h:.9,i+2)});document.fonts.ready.then(all);addEventListener('resize',all);
 const press=(set,b)=>set.forEach(o=>o.ariaPressed=o===b);
 // The setup file's address. Empty: "Coming soon". Filled in: every Download button is a link, and the help text for it shows.
-const DOWNLOAD='';
+const DOWNLOAD='https://github.com/topmark-studios/rustclient/releases/latest/download/RustClient-Setup.exe';
 if(DOWNLOAD){document.querySelectorAll('.soon').forEach(e=>{const a=document.createElement('a');a.className='pl on go get';a.href=DOWNLOAD;a.append('Download');const s=document.createElement('small');s.textContent='For Windows';a.append(s);e.replaceWith(a)});document.querySelectorAll('[data-before]').forEach(e=>e.hidden=true);document.querySelectorAll('[data-after]').forEach(e=>e.hidden=false)}
